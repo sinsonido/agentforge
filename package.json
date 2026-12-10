@@ -52,7 +52,7 @@
     "js-yaml": "^4.3.2",
     "octokit": "^5.0.5",
     "openai": "^6.49.0",
-    "ws": "^8.22.0"
+    "ws": "^8.23.2"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
